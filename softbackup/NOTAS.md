@@ -1,1 +1,1 @@
-- Al activar el respaldo automático: si tu usuario de Windows no puede darle permiso a la cuenta del sistema, SoftBackup revisa directo como la cuenta del sistema (casi siempre ya tiene acceso) en vez de marcar error
+- Configurar: "¿Dónde guardar los respaldos?" ahora está en "Qué respaldar", con botón "Abrir carpeta"
