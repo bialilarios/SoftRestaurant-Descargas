@@ -1,1 +1,2 @@
-- Permiso de SQL: si ninguna cuenta de Windows del servidor es administradora del SQL, SoftBackup copia solo un script único (cuenta del sistema + tu usuario) para pegarlo una vez en SSMS con sa
+- Horario automático: arriba del detalle ahora dice "Siguiente respaldo: mañana ... a las ..." y qué días hará
+- Permiso de SQL: si ninguna cuenta de Windows es administradora, puedes escribir una vez la contraseña de administrador (sa) y, si la recuerdas, los demás servidores con el mismo sa quedan automáticos
