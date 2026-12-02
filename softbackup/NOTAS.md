@@ -1,1 +1,3 @@
-- El permiso de SQL para el respaldo automático se otorga solo en servidores con la configuración de fábrica de SoftRestaurant; si un servidor tiene otra contraseña de administrador, la cambias en "Dar permiso"
+- Resumen: el texto de ayuda queda arriba; clic en el año elige todo el año; "sin respaldo / completo" de cada mes más legibles; el menú de opciones ya no se reabre al cerrarlo
+- Inicio: lo de los días pasados ahora va al final (primero se configura); el permiso de SQL ya no sale en rojo cuando ya está dado
+- Horario: textos sin la hora duplicada
