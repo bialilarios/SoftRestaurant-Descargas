@@ -1,1 +1,3 @@
-- Menú de la izquierda: las herramientas (Bases de prueba, zips, avisos, Bitácora, Información) van justo debajo de las sucursales, sin el hueco grande en medio
+- Menú de la izquierda más angosto, y ahora se puede ajustar su ancho arrastrando el borde con el mouse (jalándolo hasta la orilla se contrae; jalándolo de vuelta se despliega)
+- Barras para desplazarse con el estilo de la app (delgadas, más anchas al pasar el mouse, azules al arrastrar) en las páginas, el menú y las tablas
+- Pantalla de inicio sin barra de los lados en ventanas angostas
