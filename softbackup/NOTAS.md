@@ -1,3 +1,2 @@
-- Menú de la izquierda más angosto, y ahora se puede ajustar su ancho arrastrando el borde con el mouse (jalándolo hasta la orilla se contrae; jalándolo de vuelta se despliega)
-- Barras para desplazarse con el estilo de la app (delgadas, más anchas al pasar el mouse, azules al arrastrar) en las páginas, el menú y las tablas
-- Pantalla de inicio sin barra de los lados en ventanas angostas
+- Resumen: el año completo se ve de una, sin bajar; el calendario acomoda los meses y el tamaño de los días según lo que se ve de la ventana
+- La ayuda del calendario va junto al año; el aviso de los días pasados va debajo de los colores
