@@ -1,4 +1,1 @@
-- Horario: el estado ahora es una tarjeta (✔ Activado / ! No está activado) con el próximo respaldo en palabras ("mañana jueves 3 de diciembre a las 7:00 a. m.") y los botones adentro
-- Resumen: el calendario se acomoda solo para ver el año completo (6 meses por renglón cuando cabe, con el menú lateral abierto o cerrado); el resumen de cada mes va en su propio renglón y en color; clic en el año elige todo el año (se resalta al pasar el mouse); la leyenda de colores va debajo del calendario
-- El botón de opciones de Resumen abre y cierra el menú
-- Inicio: el permiso de SQL se revisa en vivo si lo guardado es viejo; días pasados al final
+- Menú de la izquierda: las herramientas (Bases de prueba, zips, avisos, Bitácora, Información) van justo debajo de las sucursales, sin el hueco grande en medio
