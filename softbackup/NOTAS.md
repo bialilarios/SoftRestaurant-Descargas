@@ -1,3 +1,4 @@
-- La ventana siempre se abre completa dentro de la pantalla (cualquier resolución o escala)
+- "Buscar actualización" encuentra las versiones nuevas en cuanto se publican
+- La ventana siempre se abre completa dentro de la pantalla
 - Configurar › Carpetas y nombres: sin barra de desplazamiento interna
 - Conexión más tolerante con SQL Server viejos (reintenta si falla el saludo inicial)
