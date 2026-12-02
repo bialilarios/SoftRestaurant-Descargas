@@ -1,1 +1,3 @@
-- Conexión más tolerante con SQL Server viejos (por ejemplo SQL 2014 en Windows Server 2022): si el saludo inicial falla, reintenta
+- La ventana siempre se abre completa dentro de la pantalla (cualquier resolución o escala)
+- Configurar › Carpetas y nombres: sin barra de desplazamiento interna
+- Conexión más tolerante con SQL Server viejos (reintenta si falla el saludo inicial)
