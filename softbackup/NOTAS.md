@@ -1,1 +1,5 @@
-- Configurar: "¿Dónde guardar los respaldos?" ahora está en "Qué respaldar", con botón "Abrir carpeta"
+- Horario automático: al activar solo dice si quedó activado; los detalles del permiso de SQL van abajo en gris
+- Permiso de SQL para el respaldo automático: se comprueba de verdad (como la cuenta del sistema); sin botón "Revisar"; si falta, copia el script para SSMS
+- "Qué se respaldará la próxima vez" ya cuenta los días que habrán terminado para el próximo automático
+- Sucursales nuevas: base completa en .zip y .bak por defecto
+- Palomita en "Carpetas y nombres" y "Más opciones"; horario de servicio ya no se corta
