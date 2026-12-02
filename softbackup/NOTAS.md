@@ -1,5 +1,1 @@
-- Idioma de SQL: pasa a español los usuarios de SQL en inglés (para que los reportes de SoftRestaurant no fallen con las fechas); se puede revertir en Bases de prueba
-- Días sin ventas: deja un aviso .txt en la carpeta; Importar lo muestra como "Sin ventas"
-- Ruta de emergencia: si la carpeta de OneDrive se pierde, se guarda en C:\SoftBackup\Emergencia con la misma estructura; "Reparar ruta" en Inicio
-- Importar avisa si no encuentra la carpeta de los zips
-- Conexión con SoftBackup Central (Información)
+- Conexión más tolerante con SQL Server viejos (por ejemplo SQL 2014 en Windows Server 2022): si el saludo inicial falla, reintenta
