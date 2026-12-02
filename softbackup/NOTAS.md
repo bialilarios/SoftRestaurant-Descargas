@@ -1,1 +1,1 @@
-- "Dar permiso / comprobar" ya no congela la ventana mientras SQL responde
+- El permiso de SQL para el respaldo automático se otorga solo en servidores con la configuración de fábrica de SoftRestaurant; si un servidor tiene otra contraseña de administrador, la cambias en "Dar permiso"
