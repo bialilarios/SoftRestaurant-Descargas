@@ -1,2 +1,2 @@
-- Si tu usuario de Windows entra al SQL pero no tiene permiso en la base, SoftBackup se lo da solo al crear la sucursal o al "Probar conexión" (con la cuenta del sistema; Windows pide permiso de administrador)
-- LEEME: problemas conocidos al instalar y cómo se resuelven
+- SoftRestaurant 11: el "Probar conexión" ya no muestra avisos por columnas que solo existen en Soft 12 (es normal; no se pierde nada)
+- El zip dice la versión real de SoftRestaurant (11 o 12)
