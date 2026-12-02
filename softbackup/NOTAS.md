@@ -1,2 +1,1 @@
-- Horario automático: arriba del detalle ahora dice "Siguiente respaldo: mañana ... a las ..." y qué días hará
-- Permiso de SQL: si ninguna cuenta de Windows es administradora, puedes escribir una vez la contraseña de administrador (sa) y, si la recuerdas, los demás servidores con el mismo sa quedan automáticos
+- "Dar permiso / comprobar" ya no congela la ventana mientras SQL responde
