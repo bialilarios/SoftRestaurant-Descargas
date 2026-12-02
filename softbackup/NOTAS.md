@@ -1,2 +1,1 @@
-- SoftRestaurant 11: el "Probar conexión" ya no muestra avisos por columnas que solo existen en Soft 12 (es normal; no se pierde nada)
-- El zip dice la versión real de SoftRestaurant (11 o 12)
+- Al activar el respaldo automático: si tu usuario de Windows no puede darle permiso a la cuenta del sistema, SoftBackup revisa directo como la cuenta del sistema (casi siempre ya tiene acceso) en vez de marcar error
