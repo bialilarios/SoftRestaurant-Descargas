@@ -1,4 +1,2 @@
-- "Buscar actualización" encuentra las versiones nuevas en cuanto se publican
-- La ventana siempre se abre completa dentro de la pantalla
-- Configurar › Carpetas y nombres: sin barra de desplazamiento interna
-- Conexión más tolerante con SQL Server viejos (reintenta si falla el saludo inicial)
+- Si tu usuario de Windows entra al SQL pero no tiene permiso en la base, SoftBackup se lo da solo al crear la sucursal o al "Probar conexión" (con la cuenta del sistema; Windows pide permiso de administrador)
+- LEEME: problemas conocidos al instalar y cómo se resuelven
