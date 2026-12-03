@@ -1,6 +1,6 @@
-- Tamaños en KB para archivos chicos (los zips de ventas de un día)
-- Bitácora: filtros Todo · Bien · Info · Avisos · Errores; columna "De qué día"; ver lo que se hizo en un mes o todo lo de los días de un mes (aunque se haya respaldado después); el texto completo se lee abajo al dar clic y el globito ya no se sale de la pantalla
-- Últimos respaldos: dice si fue automático o a mano
-- La rueda del mouse sigue con la página cuando una tabla o sección llega al tope
-- Ícono de la bandeja: un clic abre SoftBackup; el aviso del menú es corto
-- OneDrive: el espacio usado ya no cuenta las carpetas compartidas por otros
+- Corrección: las ventas ahora traen los folios facturados de las facturas hechas ese día aunque sean de cuentas de días anteriores (conviene volver a respaldar los días con facturas)
+- Catálogos y base completa llevan la fecha del día que se respalda, igual que las ventas
+- Pocas ventas ya no manda avisos: se marca con un punto amarillo en el calendario
+- Últimos respaldos: los anteriores se reconocen bien como automáticos
+- Bitácora: catálogos y base dicen eso en "De qué día"
+- Ver y comparar zips: nombre y carpeta legibles, botón Abrir carpeta; compara solo las columnas que traen los dos y dice qué datos cambiaron
