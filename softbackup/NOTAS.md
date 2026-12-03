@@ -1,2 +1,6 @@
-- Resumen: el año completo se ve de una, sin bajar; el calendario acomoda los meses y el tamaño de los días según lo que se ve de la ventana
-- La ayuda del calendario va junto al año; el aviso de los días pasados va debajo de los colores
+- Tamaños en KB para archivos chicos (los zips de ventas de un día)
+- Bitácora: filtros Todo · Bien · Info · Avisos · Errores; columna "De qué día"; ver lo que se hizo en un mes o todo lo de los días de un mes (aunque se haya respaldado después); el texto completo se lee abajo al dar clic y el globito ya no se sale de la pantalla
+- Últimos respaldos: dice si fue automático o a mano
+- La rueda del mouse sigue con la página cuando una tabla o sección llega al tope
+- Ícono de la bandeja: un clic abre SoftBackup; el aviso del menú es corto
+- OneDrive: el espacio usado ya no cuenta las carpetas compartidas por otros
