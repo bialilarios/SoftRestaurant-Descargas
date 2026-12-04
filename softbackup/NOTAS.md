@@ -1,3 +1,3 @@
-- Calendario: distingue días respaldados (verde), con el zip en la ruta de emergencia (turquesa) y hechos pero sin zip porque se borró o se movió (amarillo); estos últimos se vuelven a sacar en el siguiente respaldo
-- Si un zip se movió a otra subcarpeta, se encuentra solo por su nombre
-- Importar: "importar solo lo nuevo" viene prendido por defecto
+- El calendario de Importar ahora es igual al de Exportar: año completo de una y colores debajo
+- "Zip borrado o movido" en lugar de "Hecho, pero sin zip", con explicación clara; en el mes dice "N zips borrados"
+- Botón "Elegir los días por respaldar" (incluye los de zip borrado)
