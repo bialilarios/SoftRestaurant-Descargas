@@ -1,1 +1,1 @@
-- Si se borró el aviso "Sin ventas" .txt de un día, se vuelve a dejar en el siguiente respaldo (antes ese día quedaba sin nada en la carpeta)
+- Calendario: los días sin ventas pero con facturas u otros movimientos se ven en azul, aparte de los días sin ventas (gris)
