@@ -1,1 +1,1 @@
-- Calendario: los días sin ventas pero con facturas u otros movimientos se ven en azul, aparte de los días sin ventas (gris)
+- Calendario: consulta en la base qué días no vendieron pero tuvieron facturas, gastos, compras u otros. Filtros nuevos (siempre visibles): "Sin ventas, solo facturas u otros" (azul, ya respaldado) y "Sin respaldar · solo facturas u otros" (azul claro)
