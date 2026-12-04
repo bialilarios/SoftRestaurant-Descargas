@@ -1,1 +1,1 @@
-- Crear base vacía: ya no falla con bases que traen vistas o procedimientos rotos de origen (por ejemplo, de una tabla que no existe en Soft 11); esos se omiten y quedan anotados en la Bitácora
+- Crear base vacía: apaga primero los disparadores de la base (en algunas bases de Soft 11 hay uno que usa una tabla que no existe y hacía fallar la creación); si algo falla, el mensaje dice en qué paso
