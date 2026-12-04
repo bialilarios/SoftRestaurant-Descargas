@@ -1,2 +1,5 @@
-- Importar y Bases de prueba: revisan solas con qué cuenta entrar al SQL. Si la cuenta de Windows no es administradora y sa entra con la contraseña guardada o la de fábrica, se pone sola y se explica por qué
-- Crear base vacía: si la cuenta de Windows solo puede leer y respaldar, la crea con la cuenta de administrador de SQL y le da control total de la base de pruebas
+- Importar catálogos: por defecto "del más viejo al más nuevo": cada día de ventas entra con su catálogo de ese día (o el anterior más cercano; si no hay, el más viejo), y al final queda el más reciente
+- Importar › Horario automático explicado en 3 pasos, con un resumen de qué va a pasar
+- La copia de antes de importar se borra sola si todo sale bien (si algo falla, se queda para regresar)
+- Ya no se detiene la importación por cajas nuevas; "Sé lo que hago" aparece junto a la base destino solo si es la de una sucursal
+- Crear base vacía: más cuidado con los disparadores de la base; sa no se reintenta si ya no entró
