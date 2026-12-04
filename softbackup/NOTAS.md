@@ -1,3 +1,2 @@
-- Leyenda del calendario reorganizada en tres renglones: Respaldados / Sin respaldar / Otros, con nombres cortos y paralelos ("Con ventas", "Sin ventas, solo facturas u otros"…)
-- Punto azul en los días que además no tuvieron ventas (zip borrado, emergencia o error)
-- Columna Estado más ancha en "Día por día"
+- Resumen: botón "Ver en grande" (a la derecha del año) que abre todo el Resumen en una ventana amplia: calendario más grande, colores, día por día, últimos respaldos y la barra para respaldar. Lo que se elige o se hace ahí es lo mismo; "Cerrar ventana grande" o Esc lo regresan
+- Notas de la leyenda: se distingue el puntito en la esquina del día pintado de color
