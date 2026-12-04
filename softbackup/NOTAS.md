@@ -1,1 +1,2 @@
-- Crear base vacía: apaga primero los disparadores de la base (en algunas bases de Soft 11 hay uno que usa una tabla que no existe y hacía fallar la creación); si algo falla, el mensaje dice en qué paso
+- Importar y Bases de prueba: revisan solas con qué cuenta entrar al SQL. Si la cuenta de Windows no es administradora y sa entra con la contraseña guardada o la de fábrica, se pone sola y se explica por qué
+- Crear base vacía: si la cuenta de Windows solo puede leer y respaldar, la crea con la cuenta de administrador de SQL y le da control total de la base de pruebas
