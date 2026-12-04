@@ -1,2 +1,1 @@
-- Resumen: botón "Ver en grande" (a la derecha del año) que abre todo el Resumen en una ventana amplia: calendario más grande, colores, día por día, últimos respaldos y la barra para respaldar. Lo que se elige o se hace ahí es lo mismo; "Cerrar ventana grande" o Esc lo regresan
-- Notas de la leyenda: se distingue el puntito en la esquina del día pintado de color
+- "Ver en grande" abre solo el calendario, amplio: 3 meses por renglón con días grandes (se baja con la rueda o AvPág), los colores fijos a la derecha y la barra para respaldar abajo. Lo elegido es lo mismo que en el calendario chico
