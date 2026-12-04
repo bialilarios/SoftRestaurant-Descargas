@@ -1,1 +1,3 @@
-- Calendario: consulta en la base qué días no vendieron pero tuvieron facturas, gastos, compras u otros. Filtros nuevos (siempre visibles): "Sin ventas, solo facturas u otros" (azul, ya respaldado) y "Sin respaldar · solo facturas u otros" (azul claro)
+- Leyenda del calendario reorganizada en tres renglones: Respaldados / Sin respaldar / Otros, con nombres cortos y paralelos ("Con ventas", "Sin ventas, solo facturas u otros"…)
+- Punto azul en los días que además no tuvieron ventas (zip borrado, emergencia o error)
+- Columna Estado más ancha en "Día por día"
