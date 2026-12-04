@@ -1,3 +1,1 @@
-- El calendario de Importar ahora es igual al de Exportar: año completo de una y colores debajo
-- "Zip borrado o movido" en lugar de "Hecho, pero sin zip", con explicación clara; en el mes dice "N zips borrados"
-- Botón "Elegir los días por respaldar" (incluye los de zip borrado)
+- Si se borró el aviso "Sin ventas" .txt de un día, se vuelve a dejar en el siguiente respaldo (antes ese día quedaba sin nada en la carpeta)
