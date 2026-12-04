@@ -1,5 +1,3 @@
-- Importar catálogos: por defecto "del más viejo al más nuevo": cada día de ventas entra con su catálogo de ese día (o el anterior más cercano; si no hay, el más viejo), y al final queda el más reciente
-- Importar › Horario automático explicado en 3 pasos, con un resumen de qué va a pasar
-- La copia de antes de importar se borra sola si todo sale bien (si algo falla, se queda para regresar)
-- Ya no se detiene la importación por cajas nuevas; "Sé lo que hago" aparece junto a la base destino solo si es la de una sucursal
-- Crear base vacía: más cuidado con los disparadores de la base; sa no se reintenta si ya no entró
+- Calendario: distingue días respaldados (verde), con el zip en la ruta de emergencia (turquesa) y hechos pero sin zip porque se borró o se movió (amarillo); estos últimos se vuelven a sacar en el siguiente respaldo
+- Si un zip se movió a otra subcarpeta, se encuentra solo por su nombre
+- Importar: "importar solo lo nuevo" viene prendido por defecto
