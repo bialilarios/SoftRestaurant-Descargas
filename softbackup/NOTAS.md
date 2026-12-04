@@ -1,4 +1,1 @@
-- Nuevo: "Formato de los zips" en Configurar › Qué respaldar. Por defecto los zips salen en formato de SoftRestaurant 12 (sirve para importarse en Soft 11 y 12 con SoftBackup); con "Exportar en formato de SoftRestaurant 11" salen iguales a los del 11
-- Días sin ventas pero con información (facturas, gastos, compras…): se respaldan aunque no haya turno y se marcan con un punto azul en el calendario
-- Comparar dos zips: ver los registros de cada tabla de los dos archivos, con lo que cambió en amarillo; botones Quitar y Cambiar A por B; las tablas de Soft 12 salen como "Bien" con nota y lo capturado después sale en amarillo
-- Al importar en un Soft 11, las tablas que solo tiene Soft 12 se omiten sin aviso
+- Crear base vacía: ya no falla con bases que traen vistas o procedimientos rotos de origen (por ejemplo, de una tabla que no existe en Soft 11); esos se omiten y quedan anotados en la Bitácora
