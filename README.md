@@ -1,12 +1,12 @@
-# SoftRestaurant · Descargas
+# SoftBackup · Descargas
 
-Programas para SoftRestaurant listos para descargar.
+SoftBackup listo para descargar. Es un programa independiente para respaldar bases de SoftRestaurant; no es un producto oficial de SoftRestaurant.
 
 ## SoftBackup
 
 Respaldos automáticos de SoftRestaurant: ventas por día, catálogos y base de datos completa, en carpetas ordenadas (OneDrive).
 
-**[Descargar la última versión (SoftBackup.zip)](https://github.com/bialilarios/SoftRestaurant-Descargas/releases/latest/download/SoftBackup.zip)**
+**[Descargar la última versión (SoftBackup.zip)](https://github.com/bialilarios/SoftRestaurant-SoftBackup-Descargas/releases/latest/download/SoftBackup.zip)**
 
 1. Descomprime el zip y abre `SoftBackup.exe`.
 2. Acepta instalarlo en `C:\SoftBackup`.
