@@ -1,2 +1,1 @@
-- El calendario de Importar ahora es igual al de Exportar: colores agrupados (Importados / Por importar / Otros) y botón "Ver en grande"
-- Aviso de catálogos por importar, que no salen en el calendario porque no son de un día de ventas
+- Busca las actualizaciones en el nuevo lugar de descargas (SoftRestaurant-SoftBackup-Descargas); si no responde, en el anterior
