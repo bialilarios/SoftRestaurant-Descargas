@@ -1,1 +1,2 @@
-- "Ver en grande" abre solo el calendario, amplio: 3 meses por renglón con días grandes (se baja con la rueda o AvPág), los colores fijos a la derecha y la barra para respaldar abajo. Lo elegido es lo mismo que en el calendario chico
+- El calendario de Importar ahora es igual al de Exportar: colores agrupados (Importados / Por importar / Otros) y botón "Ver en grande"
+- Aviso de catálogos por importar, que no salen en el calendario porque no son de un día de ventas
