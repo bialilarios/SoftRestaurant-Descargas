@@ -1,3 +1,2 @@
-- Avisos por correo: cada correo registrado elige qué le llega (avisos, reportes) y cada cuándo
-- Las contraseñas ya no se muestran en pantalla
-- Si el proveedor de correo dice puerto 465, se usa 587 automáticamente
+- La prueba de restauración semanal ya no falla si una prueba anterior quedó a medias
+- Ya no se anota cada hora "Nada nuevo por importar" en la Bitácora
