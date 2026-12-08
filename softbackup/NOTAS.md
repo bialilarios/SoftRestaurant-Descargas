@@ -1,2 +1,1 @@
-- Bases de prueba y .bak: las secciones se abren y cierran con un clic para que no ocupen tanto espacio
-- Explica cómo reconoce las bases que creó SoftBackup
+- Bases de prueba y .bak: guía para ver en SoftRestaurant los datos de una base recién creada o restaurada
