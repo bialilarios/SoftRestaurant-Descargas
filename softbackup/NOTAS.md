@@ -1,2 +1,2 @@
-- Arreglo: el programa se cerraba al abrir pantallas con contraseña (Bases de prueba y .bak, Configurar, cuenta de correo)
-- Si algo falla en la ventana, ahora avisa y queda anotado (errores.txt)
+- Bases de prueba y .bak: las secciones se abren y cierran con un clic para que no ocupen tanto espacio
+- Explica cómo reconoce las bases que creó SoftBackup
