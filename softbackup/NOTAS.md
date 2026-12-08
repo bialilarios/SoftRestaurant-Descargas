@@ -1,1 +1,3 @@
-- Busca las actualizaciones en el nuevo lugar de descargas (SoftRestaurant-SoftBackup-Descargas); si no responde, en el anterior
+- Avisos por correo: cada correo registrado elige qué le llega (avisos, reportes) y cada cuándo
+- Las contraseñas ya no se muestran en pantalla
+- Si el proveedor de correo dice puerto 465, se usa 587 automáticamente
