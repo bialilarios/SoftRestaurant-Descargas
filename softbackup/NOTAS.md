@@ -1,2 +1,2 @@
-- La prueba de restauración semanal ya no falla si una prueba anterior quedó a medias
-- Ya no se anota cada hora "Nada nuevo por importar" en la Bitácora
+- Arreglo: el programa se cerraba al abrir pantallas con contraseña (Bases de prueba y .bak, Configurar, cuenta de correo)
+- Si algo falla en la ventana, ahora avisa y queda anotado (errores.txt)
